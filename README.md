@@ -1,22 +1,12 @@
-# 🔥 Create Ether Dapp [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)
-
-🛠️ An Ethereum template to help you get building ASAP with all the necessary tools you'll actually use!
-
-⛓️ This template allows you to build Full-Stack Blockchain Applications.
-
-💥 All the sections below utilize the power of TypeScript.
-
-![giphy](https://user-images.githubusercontent.com/32179921/151410477-3e4f40a6-58a6-4c3d-9677-32daeff662fe.gif)
-
 ## Technologies Used
 
-🎨 __Front-end:__
+Front-end:__
 Next.js (React), Tailwind CSS, Ethers.js, MetaMask, IPFS, Pinata
 
-👷‍♂️ __Smart Contracts:__
+Smart Contracts:__
 Hardhat, Ethers.js, TypeChain, OpenZeppelin, Mocha, Chai, Waffle
 
-🗃️ __Back-end:__
+Back-end:__
 Node.js, MongoDB, Mongoose, Express, Ethers.js, Joi
 
 ## How to Use
@@ -28,7 +18,7 @@ __NOTE: Required a UNIX terminal like Windows WSL, Bash, ZSH, Fish, Shell, etc._
 Using the script will create a new project at `my-dapp` in the current working directory.
 
 ```bash
-yarn create ether-dapp my-dapp
+yarn create Next.js_Node_ether_dapp my-dapp
 cd my-dapp
 yarn dev
 ```
@@ -86,5 +76,3 @@ If for some reason you are getting an error during the installation, try running
 yarn global remove create-ether-dapp
 yarn create ether-dapp my-dapp
 ```
-
-### Make sure to Star!🌟
